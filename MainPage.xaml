@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Grade_Tracker_1.MainPage"
+             Title="MainPage">
+    
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Entry
+                x:Name="courseName"
+                Placeholder="Course Name" />
+
+            <Entry
+                x:Name="assignmentName"
+                Placeholder="Assignment Name"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="pointsEarnedEntry"
+                Placeholder="Points Earned on Assignment"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="maxPointsEntry"
+                Placeholder="Maximum Amount of Points Possible on Assignment"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="assignmentCategory"
+                Placeholder="Assignment Weight Category"
+                HorizontalOptions="Fill" />
+
+            <Button
+                Text="Save Grade"
+                Clicked="saveGrade"
+                HorizontalOptions="Fill" />
+
+            <Entry 
+                x:Name="courseEntry" 
+                Placeholder="Course" />
+
+            <Entry 
+                x:Name="categoryEntry" 
+                Placeholder="Name for new weight category (Homework, Tests, etc.)" />
+
+            <Entry 
+                x:Name="weightEntry" 
+                Placeholder="Weight of category in decimal form (ex: 0.4 = 40% of overall grade)" 
+                Keyboard="Numeric" />
+
+            <Button 
+                Text="Create New Weight Category for Course" 
+                Clicked="saveWeight" />
+
+
+            <Button
+                Text="View Grades"
+                Clicked="jumpView" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
+
+
